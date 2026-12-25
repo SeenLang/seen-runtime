@@ -1,0 +1,25 @@
+manifest-version = 1
+
+[project]
+name = "seen_runtime"
+version = "0.1.0"
+language = "en"
+description = "Low-level memory and error runtime helpers for Seen applications"
+modules = [
+    "src/error.seen",
+    "src/memory.seen"
+]
+license = "Apache-2.0"
+repository = "https://github.com/SeenLang/seen-runtime"
+edition = "2025"
+
+[package]
+identity = "seen/runtime"
+visibility = "public"
+include = ["src/**/*.seen", "README.md", "LICENSE"]
+assets = []
+capabilities = ["ffi", "unsafe"]
+
+[dependencies]
+
+[native.dependencies]
